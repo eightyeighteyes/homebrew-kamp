@@ -11,8 +11,8 @@
 class Kamp < Formula
   desc "Automated audio library ingest daemon for Bandcamp downloads"
   homepage "https://github.com/eightyeighteyes/kamp"
-  url "https://github.com/eightyeighteyes/kamp/releases/download/v1.26.1/kamp-1.26.1.tar.gz"
-  sha256 "13894e118f38b1a5943977669ab781452193d34bd3478394735e4df70b0c904e"
+  url "https://github.com/eightyeighteyes/kamp/releases/download/v1.27.0/kamp-1.27.0.tar.gz"
+  sha256 "911a3b35cb8662a61684385c6e8aa52fd5bba9605a18ed26331c930abea14ab0"
 
   license "GPL-3.0-only"
 
